@@ -10,7 +10,7 @@
 
 [Greasyfork](https://greasyfork.org/zh-CN/scripts/596054)
 
-`@match` 为 `*://*/*`。脚本只在识别到 Sonar 页面、且路径为 Issues 列表时显示按钮，不会在 GitHub 等站点误出。
+`@match` 为 `*://*/*`。脚本只在识别到 Sonar 页面、且路径为 Issues 列表时显示按钮，不会在 GitHub 等站点误出。改过品牌的实例（例如 `data-instance` 不是 `SonarQube`）也会按页面壳识别。
 
 ## 用法
 

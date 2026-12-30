@@ -40,6 +40,15 @@ class AuthError extends Error {
 }
 
 function isSonarApp(): boolean {
+  // Rebranded installs keep the Sonar shell but rename data-instance / title.
+  const root = document.getElementById('content');
+  if (
+    root?.hasAttribute('data-instance') &&
+    root.hasAttribute('data-base-url') &&
+    root.hasAttribute('data-server-status')
+  ) {
+    return true;
+  }
   const instance = document
     .querySelector('[data-instance]')
     ?.getAttribute('data-instance');
